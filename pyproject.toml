@@ -6,7 +6,7 @@
 
 [project]
     name = 'SQLDbWrpr'
-    version = '5.2.0'
+    version = '5.2.1'
     description = 'Wrapper for importing CSV and Text files into MySQL and Postgress'
     authors = [
         { name = "Hendrik du Toit", email = "hendrik@brightedge.co.za" }
@@ -24,6 +24,7 @@
         "Programming Language :: Python :: 3.12",
         "Programming Language :: Python :: 3.13",
         "Programming Language :: Python :: 3.14",
+        "Programming Language :: Python :: 3.15",
         "Topic :: Software Development :: Libraries :: Python Modules",
     ]
     dependencies = [
@@ -43,7 +44,7 @@
         { name = "Dirk du Toit", email = "dirk@brightedge.co.za" },
     ]
     readme = { file = "README.md", content-type = "text/markdown" }
-    requires-python = ">=3.10,<3.15"
+    requires-python = ">=3.10,<3.16"
 
 [project.urls]
     # documentation = "https://readthedocs.org"
